@@ -1,0 +1,20 @@
+title: Shuxin Zhang
+description: Personal academic CV and portfolio
+url: "https://sxzhang1201.github.io"
+baseurl: ""
+
+email: s.x.zhang1201@gmail.com
+author:
+  name: Shuxin Zhang
+  title: Data Modeller
+
+data_dir: data
+
+markdown: kramdown
+theme: null
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

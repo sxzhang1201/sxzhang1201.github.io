@@ -1,0 +1,161 @@
+:root {
+  --bg: #ffffff;
+  --text: #222222;
+  --muted: #666666;
+  --border: #e6e6e6;
+  --link: #005f8f;
+  --max-width: 880px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: var(--max-width);
+  padding: 1rem 1.25rem;
+}
+
+.brand {
+  color: var(--text);
+  font-weight: 650;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  text-transform: lowercase;
+}
+
+.page {
+  margin: 0 auto;
+  max-width: var(--max-width);
+  padding: 2rem 1.25rem 4rem;
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0 auto;
+  max-width: var(--max-width);
+  padding: 1rem 1.25rem 2rem;
+}
+
+h1 {
+  font-size: 2.1rem;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+h2,
+h3 {
+  margin-top: 2.2rem;
+}
+
+h3 {
+  border-bottom: 1px solid var(--border);
+  font-size: 1.2rem;
+  padding-bottom: 0.35rem;
+}
+
+h5 {
+  font-size: 1rem;
+  margin: 0;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  width: 100%;
+}
+
+td,
+th {
+  border-bottom: 1px solid var(--border);
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.cv-entry {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  margin: 1.4rem 0;
+}
+
+.cv-date {
+  color: var(--muted);
+  font-size: 0.95rem;
+  padding-top: 0.1rem;
+}
+
+.cv-content p {
+  margin: 0.25rem 0 0.6rem;
+}
+
+.cv-content ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.publication {
+  margin: 1rem 0;
+}
+
+.publication p {
+  margin: 0;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 700px) {
+  .nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .cv-entry {
+    gap: 0.2rem;
+    grid-template-columns: 1fr;
+  }
+}

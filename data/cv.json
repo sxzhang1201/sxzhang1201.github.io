@@ -1,0 +1,245 @@
+{
+  "$schema": "https://jsonresume.org/schema/",
+  "meta": {
+    "source": {
+      "file": "/Users/zhangshuxin/Documents/Find Jobs/Netherlands/ABN/CV_SZ.doc",
+      "convertedOn": "2026-04-26",
+      "notes": [
+        "Converted from the plain text extracted from the original Word document.",
+        "This file follows the JSON Resume structure where possible, with an additional custom section for research projects and selected publications."
+      ]
+    }
+  },
+  "basics": {
+    "name": "Shuxin Zhang",
+    "label": "Data Modeller",
+    "email": "s.x.zhang1201@gmail.com",
+    "summary": "Data Modeller with a strong foundation in data modelling, metadata, and data governance, supported by a PhD in Medical Informatics. Experienced in translating business requirements into conceptual, logical, and physical data models, and in working with structured customer-like datasets across multiple sources. Skilled in collaborating with stakeholders, documenting definitions and metadata, and supporting data engineers with implementation. Motivated to grow within an enterprise banking environment and contribute to high-quality, reliable customer data products.",
+    "profiles": [
+      {
+        "network": "ORCID",
+        "username": "0000-0003-4715-9070",
+        "url": "https://orcid.org/0000-0003-4715-9070"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "Google Scholar Profile",
+        "url": "https://scholar.google.com/citations"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Amsterdam University Medical Center",
+      "area": "Medical Informatics",
+      "studyType": "PhD",
+      "startDate": "2019-10",
+      "endDate": "2024-11",
+      "summary": "Dissertation: Improving Biomedical Data Interoperability with Semantic Web Technology"
+    },
+    {
+      "institution": "University of Amsterdam",
+      "area": "Medical Informatics",
+      "studyType": "MSc",
+      "startDate": "2017-02",
+      "endDate": "2019-01",
+      "courses": [
+        "Advanced Data Analysis in Medicine",
+        "Artificial Intelligence in Health Informatics",
+        "Advanced Medical Imaging Processing"
+      ]
+    },
+    {
+      "institution": "University of Amsterdam",
+      "area": "Medical Informatics",
+      "studyType": "Pre-MSc",
+      "startDate": "2016-02",
+      "endDate": "2017-01",
+      "courses": [
+        "Biostatistics",
+        "Artificial Intelligence in Health Informatics",
+        "Informatics"
+      ]
+    },
+    {
+      "institution": "Zhejiang University",
+      "area": "Pharmacy",
+      "studyType": "BSc",
+      "startDate": "2011-09",
+      "endDate": "2015-07",
+      "courses": [
+        "Pharmaceutical Statistics",
+        "Fundamentals of Computer Science and Technology",
+        "Fundamentals of Java Programming"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming",
+      "keywords": [
+        "Python",
+        "R",
+        "SQL",
+        "Java"
+      ]
+    },
+    {
+      "name": "Semantic Web Technologies",
+      "keywords": [
+        "RDF",
+        "SPARQL",
+        "OWL",
+        "SHACL",
+        "Protege"
+      ]
+    },
+    {
+      "name": "Data Management",
+      "keywords": [
+        "Data Stewardship",
+        "Software Engineering",
+        "Metadata Management"
+      ]
+    }
+  ],
+  "work": [
+    {
+      "name": "The Netherlands ME/CFS Cohort and Biobank Consortium",
+      "position": "FAIR Data Manager",
+      "department": "Department of Medical Psychology",
+      "startDate": "2024-01",
+      "endDate": null,
+      "summary": "Build the FAIR data infrastructure for ME/CFS cohort and biobank data.",
+      "highlights": [
+        "Designed and implemented data pipeline with SOPs for data collection, organization, conversion, and distribution of survey data, device data, biobank data, and lab data.",
+        "Harmonized cohort data with other clinically relevant projects through ontologies.",
+        "Analysed multiple data sources and translated requirements into structured data models.",
+        "Defined data definitions, metadata, and codebooks to ensure shared understanding.",
+        "Collaborated with data engineers to support physical model implementation in Snowflake.",
+        "Acted as liaison between domain experts and technical teams."
+      ]
+    },
+    {
+      "name": "The European Joint Programme on Rare Diseases",
+      "position": "FAIR Data Steward",
+      "department": "Department of Epidemiology and Data Science",
+      "startDate": "2021-07",
+      "endDate": "2023-06",
+      "summary": "Supported the FAIRification of rare-disease registries throughout Europe.",
+      "highlights": [
+        "Assisted rare-disease patient registries in making their data FAIR.",
+        "Conducted semantic data modelling for rare-disease data using SHACL.",
+        "Developed Smart Guidance to streamline data stewardship workflows.",
+        "Organized 12 training events for making rare-disease data more reusable."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Facilitating the Interoperability of Health Data through Semantic Web Technologies",
+      "type": "PhD Research Project",
+      "organization": "Amsterdam University Medical Center",
+      "department": "Department of Medical Informatics",
+      "startDate": "2019-10",
+      "endDate": "2024-11",
+      "highlights": [
+        "Developed an automated approach for quality assessment of RDF data.",
+        "Explored the semantic mapping among various health data standards such as FHIR, OMOP, CDISC, and OpenEHR.",
+        "Investigated the role of FAIRification stewardship for making data FAIR."
+      ]
+    },
+    {
+      "name": "Active Learning for Workload Reduction of Automated Screening in Systematic Reviews",
+      "type": "Master Research Project",
+      "organization": "Amsterdam University Medical Center",
+      "department": "Department of Epidemiology and Data Science",
+      "startDate": "2018-02",
+      "endDate": "2018-11",
+      "highlights": [
+        "Performed natural language processing to prepare text data from provided articles.",
+        "Used supervised text classification and active learning methods to automate the screening task for systematic reviews."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "name": "Cross-Standard Health Data Harmonization using Semantics of Data Elements",
+      "publisher": "Scientific Data",
+      "releaseDate": "2024",
+      "authors": [
+        "Zhang, S.",
+        "Benis, N.",
+        "Cornet, R."
+      ],
+      "summary": "Scientific Data 11, 1407 (2024)."
+    },
+    {
+      "name": "Assessing resolvability, parsability, and consistency of RDF resources: a use case in rare diseases",
+      "publisher": "Journal of Biomedical Semantics",
+      "releaseDate": "2023",
+      "authors": [
+        "Zhang, S.",
+        "Benis, N.",
+        "Cornet, R."
+      ],
+      "summary": "Journal of Biomedical Semantics, 14(1), 19."
+    },
+    {
+      "name": "Automated approach for quality assessment of RDF resources",
+      "publisher": "BMC Medical Informatics and Decision Making",
+      "releaseDate": "2023",
+      "authors": [
+        "Zhang, S.",
+        "Benis, N.",
+        "Cornet, R."
+      ],
+      "summary": "BMC Medical Informatics and Decision Making 23 (Suppl 1), 90."
+    },
+    {
+      "name": "Towards FAIRification of sensitive and fragmented rare disease patient data: challenges and solutions in European reference network registries",
+      "publisher": "Orphanet Journal of Rare Diseases",
+      "releaseDate": "2022",
+      "authors": [
+        "Zhang, S.",
+        "dos Santos Vieira, B.",
+        "Bernabe, C. H.",
+        "et al."
+      ],
+      "summary": "Orphanet Journal of Rare Diseases 17, 436. Zhang, S. listed as co-first author."
+    },
+    {
+      "name": "Semantic modelling of common data elements for rare disease registries, and a prototype workflow for their deployment over registry data",
+      "publisher": "Journal of Biomedical Semantics",
+      "releaseDate": "2022",
+      "authors": [
+        "Kaliyaperumal, R.",
+        "Wilkinson, M. D.",
+        "Moreno, P. A.",
+        "Benis, N.",
+        "Cornet, R.",
+        "Dos Santos Vieira, B.",
+        "Dumontier, M.",
+        "Bernabe, C. H.",
+        "Jacobsen, A.",
+        "Le Cornec, C. M. A.",
+        "Godoy, M. P.",
+        "Queralt-Rosinach, N.",
+        "Schultze Kool, L. J.",
+        "Swertz, M. A.",
+        "van Damme, P.",
+        "van der Velde, K. J.",
+        "Lalout, N.",
+        "Zhang, S.",
+        "Roos, M."
+      ],
+      "summary": "Journal of Biomedical Semantics, 13(1), 9."
+    }
+  ],
+  "references": [
+    {
+      "name": "Publication note",
+      "reference": "* Corresponding author. For the full publication list, visit the linked Google Scholar profile or ORCID profile."
+    }
+  ]
+}
